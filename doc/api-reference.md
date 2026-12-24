@@ -2,7 +2,7 @@
 
 > - 数据源：[API 概览](https://cloud.tencent.com/document/api/876/34809) · [依赖产品接口指引](https://cloud.tencent.com/document/api/876/34808)
 > - 所有接口均为腾讯云 API 3.0 管控面接口，支持各语言官方 SDK 调用；也可通过 CloudBase MCP 的 `callCloudApi` 工具或 [API Explorer](https://console.cloud.tencent.com/api/explorer) 直接调用
-> - 最近同步：2026-12-23
+> - 最近同步：2026-12-24
 
 ## API 概览
 
@@ -210,6 +210,13 @@
 | [GetFunction](https://cloud.tencent.com/document/api/876/137948) | 获取云函数详情 | 20 |
 | [DownloadFunction](https://cloud.tencent.com/document/api/876/137949) | 获取云函数地址并下载 | 20 |
 | [UpdateFunctionCode](https://cloud.tencent.com/document/api/876/137952) | 更新云函数代码 | 20 |
+
+### FlexdbPaas相关接口
+
+| 接口名称 | 接口功能 | 频率限制（次/秒） |
+| --- | --- | --- |
+| [DescribePGRealtimeSettings](https://cloud.tencent.com/document/api/876/142749) | 查询 Realtime 设置信息 | 20 |
+| [ModifyPGRealtimeSettings](https://cloud.tencent.com/document/api/876/142748) | 修改Realtime设置 | 20 |
 
 > 注意：
 > 
